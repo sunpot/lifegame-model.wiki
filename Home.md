@@ -1,6 +1,6 @@
 # Results
 
-- [3/23 - 01]()
+- [3/23 - 01](https://github.com/sunpot/lifegame-model/wiki/3-23-01)
 ```
 hidden: 400
 lr: 1.0
